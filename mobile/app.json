@@ -21,10 +21,20 @@
       "package": "com.paytmbusinesspulse.app"
     },
     "plugins": [
-      "expo-router"
+      "expo-router",
+      "expo-asset",
+      "expo-font"
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "b4b02f54-5b7e-47e2-9cc1-81307f6566d2"
+      }
     }
   }
 }
