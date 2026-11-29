@@ -1581,7 +1581,7 @@ class ActionAgentService:
             SupplierCatalogItem(
                 id=s.id,
                 name=s.name,
-                phone=s.phone,
+                phone=s.phone_masked,
                 is_active=bool(s.is_active),
                 is_verified=bool(s.is_verified),
                 lead_time_days=max(int(s.lead_time_days), 1),
