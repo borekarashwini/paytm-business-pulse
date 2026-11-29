@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Paytm Business Pulse",
+    "slug": "paytm-business-pulse",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "paytmbusinesspulse",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#002970",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.paytmbusinesspulse.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#002970"
+      },
+      "package": "com.paytmbusinesspulse.app"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

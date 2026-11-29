@@ -1,0 +1,6 @@
+{
+  "name": "Paytm Business Pulse",
+  "description": "AI-powered merchant business management application with deterministic Python/Pandas financial analytics, Supabase PostgreSQL persistence, Gemini EN/HI explanations, and a safety-gated Supplier Reorder Agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
