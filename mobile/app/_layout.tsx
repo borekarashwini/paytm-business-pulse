@@ -7,12 +7,34 @@ import React from "react";
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { SafeAreaProvider } from "react-native-safe-area-context";
+import { ActivityIndicator, View } from "react-native";
+import { useFonts } from "expo-font";
+import Ionicons from "@expo/vector-icons/Ionicons";
 
 import { ScreenErrorBoundary } from "@/components/ScreenErrorBoundary";
 import { MerchantProvider } from "@/context/MerchantContext";
 import { Colors } from "@/theme/tokens";
 
 export default function RootLayout() {
+  const [fontsLoaded, fontError] = useFonts({
+    ...Ionicons.font,
+  });
+
+  if (!fontsLoaded && !fontError) {
+    return (
+      <View
+        style={{
+          flex: 1,
+          alignItems: "center",
+          justifyContent: "center",
+          backgroundColor: Colors.navy,
+        }}
+      >
+        <ActivityIndicator size="large" color={Colors.cyan} />
+      </View>
+    );
+  }
+
   return (
     <SafeAreaProvider>
       <ScreenErrorBoundary>

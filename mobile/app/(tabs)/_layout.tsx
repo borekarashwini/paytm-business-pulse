@@ -125,8 +125,8 @@ export default function TabsLayout() {
 
 const styles = StyleSheet.create({
   headerBtn: {
-    minWidth: 44,
-    minHeight: 44,
+    width: 44,
+    height: 44,
     alignItems: "center",
     justifyContent: "center",
     marginRight: 8,
