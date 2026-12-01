@@ -100,5 +100,15 @@ Never commit API keys, database credentials or `.env` files.
 **AI Engine:** Google Gemini
 
 ---
+## APP Screenshots
+
+<img width="1080" height="5460" alt="01-merchant-dashboard" src="https://github.com/user-attachments/assets/f17c30e1-783e-42c3-8cf6-ac7641ce3c1e" />
+<img width="1080" height="5460" alt="02-money-map" src="https://github.com/user-attachments/assets/4ff7cb34-7dab-4d13-adf5-727a8f02cf38" />
+<img width="1080" height="5460" alt="03-verified-ai-narratives" src="https://github.com/user-attachments/assets/e66e4c7e-10a5-40b7-8850-eee226265f2c" />
+<img width="1080" height="5460" alt="04-supplier-reorder-agent" src="https://github.com/user-attachments/assets/43675b13-208e-4282-b2c6-9cf933eeace3" />
+<img width="1080" height="5460" alt="05-audit-trail-all-events" src="https://github.com/user-attachments/assets/4e9c6328-f589-4a9b-bb25-c57b03556cee" />
+<img width="1080" height="5129" alt="06-audit-trail-merchant-filter" src="https://github.com/user-attachments/assets/83f8fb9e-1f4f-409e-8be6-3d4b881baa30" />
+<img width="1080" height="2310" alt="07-backend-configuration-safety" src="https://github.com/user-attachments/assets/756c783d-dd5d-47f3-a49d-9ce630328f53" />
+
 
 *Built as an AI-first merchant business intelligence solution for the Paytm Build for India Hackathon.*
