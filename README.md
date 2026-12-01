@@ -9,7 +9,7 @@ Paytm Business Pulse helps merchants understand their business performance, iden
 | Component | Link |
 |---|---|
 | 🌐 Web Application | [Launch Web App](https://paytm-business-pulse.vercel.app) |
-| 📱 Android Application | [Install Android APK](https://expo.dev/accounts/ashwinib24/projects/paytm-business-pulse/builds/42d8c06b-6065-4292-9278-097e31184c77) |
+| 📱 Android Application | [Install Android APK](https://expo.dev/accounts/ashwinib24/projects/paytm-business-pulse/builds/ea76b9f0-8fb8-4e31-9eba-a307c08842a2) |
 | ⚙️ Backend API | [Render Backend](https://paytm-business-pulse.onrender.com) |
 | 📖 API Documentation | [FastAPI Swagger Docs](https://paytm-business-pulse.onrender.com/docs) |
 | 🗄️ Database Health | [Database Health Check](https://paytm-business-pulse.onrender.com/health/database) |
